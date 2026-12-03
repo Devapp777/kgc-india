@@ -428,7 +428,17 @@
         .x-look__b { margin-top: 0 !important; }
       }
     </style>
-  </head>
+  <style id="kgc-mobile-failsafe">
+@media (max-width:1023px){
+ .x-js .x-rv,.x-js .x-clip,.x-js .x-split,.x-js .x-split *,.x-js .x-hero .x-fade,.x-js .x-hero *{opacity:1!important;visibility:visible!important;clip-path:none!important;transform:none!important;}
+ .x-js img{opacity:1!important;visibility:visible!important;clip-path:none!important;}
+ .x-loading .x-loader{display:none!important}
+ .x-loading body{overflow:auto!important}
+}
+.x-failsafe .x-rv,.x-failsafe .x-clip,.x-failsafe .x-split,.x-failsafe .x-split *{opacity:1!important;clip-path:none!important;transform:none!important}
+</style>
+<script>(function(){var R=document.documentElement;function go(){R.classList.remove("x-loading");R.classList.add("x-ready");}setTimeout(go,2500);if(matchMedia("(max-width:1023px)").matches){go();}setTimeout(function(){R.classList.add("x-failsafe");},6000);})();</script>
+</head>
   <body>
     <div class="x-site" id="top">
       <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1075,6 +1085,24 @@
         .x-fx .x-num::before, .x-fx .x-num::after { transform: none !important; }
         .x-fx .x-h2::after { background-size: 47.5px 1px, 47.5px 1px !important; background-position: 0 55%, 84.5px 55% !important; }
         .x-marquee__set { transform: none !important; }
+      }
+
+      /* ===== mobile fix pass ===== */
+      html, body { overflow-x: clip; }
+      @media not all and (hover: hover) and (pointer: fine) {
+        .x-dot, .x-view, .x-cur-dot, .x-cur-ring { display: none !important; }
+      }
+      @media (max-width: 768px) {
+        .x-hero__media { height: 60svh; }
+        .x-hero__media img { object-position: 22% 30%; }
+        .x-hero__media::after { height: 18%; background: linear-gradient(0deg, var(--x-paper-2) 0%, rgba(251,248,242,0) 100%); }
+        .x-hero::before { display: none; }
+        .x-hero__copy { padding-bottom: 96px; max-width: 100%; }
+        .x-hero .x-num { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; font-size: 12px; letter-spacing: .14em; line-height: 1.6; }
+        .x-hero .x-num::before, .x-hero .x-num::after { display: none; }
+        .x-hero .x-h1 { font-size: clamp(40px, 11vw, 56px); overflow-wrap: normal; word-break: keep-all; hyphens: none; }
+        .x-wa { width: 54px; height: 54px; right: 16px; bottom: 16px; }
+        .x-nav__right .x-icon { display: none; }
       }
     </style>
     <script>
