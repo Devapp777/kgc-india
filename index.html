@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700;1,800&family=Manrope:wght@400;500;600;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
     />
     <link rel="stylesheet" href="hark.css" />
     <link rel="stylesheet" href="hark-hero.css" />
@@ -26,8 +26,9 @@
       :root {
         --x-paper: #F7F2E9; --x-paper-2: #FBF8F2; --x-ink: #120F0C; --x-ink-2: #2E2822;
         --x-gold: #A8742A; --x-gold-text: #7E531A; --x-red: #8C3B2A; --x-rule: rgba(18,15,12,.2); --x-field: #6B6054;
-        --x-serif: "Playfair Display", "Bodoni 72", "Didot", Georgia, "Times New Roman", serif;
-        --x-sans: "Manrope", var(--sans), system-ui, sans-serif;
+        --x-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+        --x-sans: "EB Garamond", Georgia, "Times New Roman", serif;
+        --x-caps: "Cinzel", Georgia, "Times New Roman", serif;
         --x-pad: clamp(20px, 5vw, 72px);
         --x-ease: cubic-bezier(.22,.8,.2,1);
         color-scheme: light;
@@ -340,49 +341,59 @@
         .x-hero__media img { transform: none; }
       }
 
-      /* bold editorial typography */
-      body { font: 500 17px/1.7 var(--x-sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; font-kerning: normal; }
-      .x-h1, .x-h2, .x-pillars h3, .x-card__body h3, .x-steps h3, .x-whole__list span, .x-menu li a { font-feature-settings: "kern", "liga", "lnum"; color: var(--x-ink); }
-      .x-h1 { font: 700 clamp(46px, 7.6vw, 116px)/1 var(--x-serif); letter-spacing: -.03em; }
+      /* classic heritage typography: Cormorant Garamond headlines, Cinzel engraved caps, EB Garamond reading text */
+      body { font: 500 18px/1.65 var(--x-sans); color: var(--x-ink); font-variant-numeric: oldstyle-nums proportional-nums; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; font-kerning: normal; font-feature-settings: "kern", "liga", "onum"; }
+
+      /* headlines */
+      .x-h1, .x-h2, .x-pillars h3, .x-card__body h3, .x-steps h3, .x-whole__list span, .x-menu li a, .x-marquee__set span, .x-marks span, .x-card__type span, .x-craft__stepno { font-family: var(--x-serif); font-feature-settings: "kern", "liga", "lnum"; font-variant-numeric: lining-nums; }
+      .x-h1, .x-h2, .x-pillars h3, .x-card__body h3, .x-steps h3, .x-whole__list span, .x-menu li a { color: var(--x-ink); }
       .x-hero__copy { max-width: 1000px; }
-      .x-h2 { font: 700 clamp(42px, 6.2vw, 90px)/1.04 var(--x-serif); letter-spacing: -.028em; }
-      .x-h2 em, .x-h1 em { font-weight: 800; letter-spacing: -.02em; }
-      .x-h1 em::after { height: 3px; }
-      .x-marquee__set span { font: italic 700 clamp(44px, 7vw, 104px)/1.1 var(--x-serif); letter-spacing: -.02em; }
-      .x-marks span { font: italic 800 clamp(48px, 9.4vw, 148px)/1 var(--x-serif); letter-spacing: -.035em; }
-      .x-card__type span { font: italic 700 clamp(60px, 6vw, 92px)/1 var(--x-serif); letter-spacing: -.03em; }
-      .x-craft__stepno { font: italic 700 clamp(60px, 7.6vw, 112px)/1 var(--x-serif); letter-spacing: -.03em; }
-      .x-menu li a { font: 700 clamp(36px, 9.5vw, 54px)/1.08 var(--x-serif); letter-spacing: -.025em; }
-      .x-pillars h3 { font: 700 clamp(24px, 2.4vw, 32px)/1.18 var(--x-serif); letter-spacing: -.015em; }
-      .x-card__body h3 { font: 700 clamp(25px, 2.3vw, 31px)/1.15 var(--x-serif); letter-spacing: -.015em; }
-      .x-steps h3 { font: 700 clamp(25px, 2.5vw, 34px)/1.18 var(--x-serif); letter-spacing: -.015em; }
-      .x-whole__list span { font: 600 clamp(25px, 2.7vw, 36px)/1.18 var(--x-serif); letter-spacing: -.015em; }
-      .x-pillars b, .x-card__type p { font-weight: 600; }
-      .x-pillars b { font-size: 20px; }
-      .x-card__type p { color: var(--x-ink-2); font-size: 19px; }
-      .x-sign { font-weight: 600; }
-      .x-foot__line { font: italic 600 22px/1.4 var(--x-serif) !important; }
-      .x-nav__logo > span { font: 800 21px/1 var(--x-serif); letter-spacing: .14em; color: var(--x-ink); }
+      .x-h1 { font: 700 clamp(42px, 8.4vw + 10px, 120px)/1.02 var(--x-serif); letter-spacing: .005em; }
+      .x-h2 { font: 700 clamp(44px, 6.9vw, 100px)/1.04 var(--x-serif); letter-spacing: .005em; }
+      .x-h2 em, .x-h1 em { font-style: italic; font-weight: 600; letter-spacing: .01em; color: var(--x-gold-text); }
+      .x-h1 em::after { height: 2px; }
+      .x-h2::after { content: "\2766"; display: block; width: 132px; margin-top: 26px; font: normal 400 20px/1 Georgia, "Times New Roman", serif; letter-spacing: 0; text-align: center; color: var(--x-gold-text); background: linear-gradient(90deg, var(--x-gold) 0 36%, transparent 36% 64%, var(--x-gold) 64%) 0 55% / 100% 1px no-repeat; }
+      .x-marquee__set span { font: italic 600 clamp(48px, 7.6vw, 112px)/1.1 var(--x-serif); letter-spacing: .01em; }
+      .x-marks span { font: italic 600 clamp(52px, 10vw, 160px)/1 var(--x-serif); letter-spacing: .005em; }
+      .x-card__type span { font: italic 600 clamp(66px, 6.6vw, 100px)/1 var(--x-serif); letter-spacing: .005em; }
+      .x-craft__stepno { font: italic 600 clamp(66px, 8.2vw, 124px)/1 var(--x-serif); letter-spacing: .01em; }
+      .x-menu li a { font: 700 clamp(40px, 10.5vw, 60px)/1.08 var(--x-serif); letter-spacing: .005em; }
+      .x-pillars h3 { font: 700 clamp(27px, 2.7vw, 36px)/1.15 var(--x-serif); letter-spacing: .005em; }
+      .x-card__body h3 { font: 700 clamp(28px, 2.6vw, 35px)/1.12 var(--x-serif); letter-spacing: .005em; }
+      .x-steps h3 { font: 700 clamp(28px, 2.8vw, 38px)/1.15 var(--x-serif); letter-spacing: .005em; }
+      .x-whole__list span { font: 600 clamp(28px, 3vw, 40px)/1.15 var(--x-serif); letter-spacing: .005em; }
+      .x-pillars b { font: italic 600 23px/1 var(--x-serif); color: var(--x-gold-text); }
+      .x-card__type p { font: italic 600 22px/1.35 var(--x-serif); color: var(--x-ink-2); }
+      .x-sign { font: italic 600 clamp(25px, 2.3vw, 29px)/1.3 var(--x-serif); color: var(--x-gold-text); }
+      .x-foot__line { font: italic 600 25px/1.35 var(--x-serif) !important; }
+      .x-nav__logo > span { font: 700 19px/1 var(--x-caps); letter-spacing: .16em; color: var(--x-ink); }
 
-      .x-body, .x-hero__sub { font-size: 18px; font-weight: 500; line-height: 1.72; color: var(--x-ink-2); }
-      .x-pillars p, .x-steps p, .x-card__body p { font-weight: 500; color: var(--x-ink-2); line-height: 1.65; }
-      .x-card__body p { font-size: 16px; }
-      .x-form__foot p, .x-foot p { font-weight: 500; color: var(--x-ink-2); }
-      .x-form__foot p { font-size: 14px; }
-      .x-foot p { font-size: 15px; }
+      /* reading text */
+      .x-body, .x-hero__sub { font: 500 19px/1.65 var(--x-sans); color: var(--x-ink-2); }
+      .x-pillars p, .x-steps p, .x-card__body p { font: 500 18px/1.65 var(--x-sans); color: var(--x-ink-2); }
+      .x-card__body p { font-size: 17px; }
+      .x-feat__list li { font: 600 19px/1.5 var(--x-sans); color: var(--x-ink); }
+      .x-form__foot p, .x-foot p { font-family: var(--x-sans); font-weight: 500; color: var(--x-ink-2); }
+      .x-form__foot p { font-size: 15px; }
+      .x-foot p { font-size: 16px; }
+      .x-field input, .x-field select, .x-field textarea { font: 500 17px/1.4 var(--x-sans); }
 
-      .x-label, .x-num, .x-nav__logo small, .x-nav__links a, .x-menu li a small, .x-steps b, .x-whole__list b, .x-dl dt, .x-field label, .x-btn, .x-tlink, .x-view { font-weight: 600; text-transform: uppercase; letter-spacing: .24em; }
+      /* engraved caps: eyebrows, nav, labels, buttons, numbers */
+      .x-label, .x-num, .x-nav__logo small, .x-nav__links a, .x-menu li a small, .x-steps b, .x-whole__list b, .x-feat__list b, .x-dl dt, .x-field label, .x-btn, .x-tlink, .x-view { font-family: var(--x-caps); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .2em; font-variant-numeric: lining-nums; }
+      .x-nav__links a { font-size: 12.5px; letter-spacing: .18em; color: var(--x-ink); }
+      .x-num { font-size: 12.5px; letter-spacing: .22em; }
+      .x-btn { letter-spacing: .2em; }
       .x-label, .x-dl dt, .x-field label, .x-nav__logo small { color: var(--x-ink-2); }
-      .x-num, .x-steps b, .x-whole__list b, .x-menu li a small { color: var(--x-gold-text); }
-      .x-nav__links a { color: var(--x-ink); }
-      .x-num::after { opacity: .85; }
+      .x-num, .x-steps b, .x-whole__list b, .x-feat__list b, .x-menu li a small { color: var(--x-gold-text); }
+      .x-num::before { content: ""; width: 28px; height: 1px; background: var(--x-gold); flex-shrink: 0; }
+      .x-num::after { background: var(--x-gold); opacity: 1; flex-shrink: 0; }
 
-      .x-dl dd { font: 700 24px/1.35 var(--x-serif); color: var(--x-ink); letter-spacing: -.005em; }
-      .x-dl dd .x-mono { font: 700 16px/1.4 var(--x-sans); letter-spacing: .1em; }
-      .x-dl dd .x-tlink { font-weight: 600; }
+      /* contact details */
+      .x-dl dd { font: 600 22px/1.4 var(--x-sans); color: var(--x-ink); letter-spacing: .005em; font-variant-numeric: lining-nums; }
+      .x-dl dd .x-mono { font: 600 15px/1.4 var(--x-caps); letter-spacing: .14em; }
+      .x-dl dd .x-tlink { font-size: 12px; }
       .x-foot__links .x-tlink { font-weight: 700; color: var(--x-ink); }
-      .x-foot__base { font-weight: 700; color: var(--x-ink); }
-      .x-field input, .x-field select, .x-field textarea { font-weight: 500; }
+      .x-foot__base { font-weight: 600; color: var(--x-ink); }
 
       /* stronger scrim so dark type stays crisp over the photo */
       .x-hero::before { background: linear-gradient(90deg, rgba(251,248,242,.94) 0%, rgba(251,248,242,.8) 36%, rgba(251,248,242,.35) 56%, rgba(251,248,242,0) 72%); }
