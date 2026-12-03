@@ -10,7 +10,7 @@
     <meta property="og:site_name" content="KGC — Kayson Global Crafts" />
     <meta property="og:title" content="KGC — Kayson Global Crafts · Plain Superwool Shawls, Stoles &amp; Dress Fabrics, Kashmir" />
     <meta property="og:description" content="Solid-colour Superwool shawls, stoles and dress-material fabrics from Srinagar, ready for your dye, embroidery, print or label." />
-    <meta property="og:image" content="https://devapp777.github.io/kgc-india/img/sw-hero.jpg" />
+    <meta property="og:image" content="https://devapp777.github.io/kgc-india/img/fx-hero.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="kgc-logo-kayson.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -396,8 +396,37 @@
       .x-foot__base { font-weight: 600; color: var(--x-ink); }
 
       /* stronger scrim so dark type stays crisp over the photo */
-      .x-hero::before { background: linear-gradient(90deg, rgba(251,248,242,.94) 0%, rgba(251,248,242,.8) 36%, rgba(251,248,242,.35) 56%, rgba(251,248,242,0) 72%); }
+      .x-hero::before { background: linear-gradient(270deg, rgba(251,248,242,.94) 0%, rgba(251,248,242,.8) 36%, rgba(251,248,242,.35) 56%, rgba(251,248,242,0) 72%); }
       .x-hero__scroll { color: var(--x-ink); }
+
+      /* hero: model on the left, copy in the right column */
+      .x-hero__media img { object-position: 30% 50%; }
+      @media (min-width: 761px) {
+        .x-hero__copy { justify-self: end; width: 50%; max-width: none; padding-left: 0; padding-right: var(--x-pad); }
+        .x-hero .x-h1 { font-size: clamp(42px, 5.8vw, 104px); }
+        .x-hero__scroll { right: auto; left: var(--x-pad); }
+      }
+      @media (max-width: 760px) {
+        .x-hero__media img { object-position: 22% 50%; }
+        .x-hero__media::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(0deg, var(--x-paper-2) 0%, rgba(251,248,242,.7) 40%, rgba(251,248,242,0) 100%); pointer-events: none; }
+      }
+
+      /* lookbook */
+      .x-look__head { max-width: 900px; display: grid; gap: 28px; margin-bottom: clamp(48px, 7vw, 96px); }
+      .x-look { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: clamp(48px, 7vw, 96px); }
+      .x-look figure { margin: 0; display: grid; gap: 16px; }
+      .x-look__a { grid-column: 1 / span 5; }
+      .x-look__b { grid-column: 8 / span 5; margin-top: 120px !important; }
+      .x-look__c { grid-column: 1 / -1; }
+      .x-look__frame { overflow: hidden; border: 1px solid transparent; transition: border-color .8s var(--x-ease), clip-path 1.4s cubic-bezier(.76,0,.24,1); }
+      .x-look__frame img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 5; transition: transform 1.6s var(--x-ease); }
+      .x-look__c .x-look__frame img { aspect-ratio: 16 / 9; }
+      .x-look figure:hover .x-look__frame { border-color: var(--x-gold); }
+      .x-look figure:hover .x-look__frame img { transform: scale(1.05); }
+      @media (max-width: 760px) {
+        .x-look__a, .x-look__b, .x-look__c { grid-column: 1 / -1; }
+        .x-look__b { margin-top: 0 !important; }
+      }
     </style>
   </head>
   <body>
@@ -425,6 +454,7 @@
           <li><a href="#craft">Craft</a></li>
           <li><a href="#trade">Trade</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#lookbook">Lookbook</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <div class="x-nav__right">
@@ -442,6 +472,7 @@
           <li><a href="#craft"><small>07</small>Craft</a></li>
           <li><a href="#trade"><small>08</small>Trade</a></li>
           <li><a href="#about"><small>03</small>About</a></li>
+          <li><a href="#lookbook"><small>LB</small>Lookbook</a></li>
           <li><a href="#contact"><small>09</small>Contact</a></li>
         </ol>
         <div class="x-menu__foot">
@@ -454,7 +485,7 @@
         <!-- 01 Hero -->
         <section class="x-hero" aria-labelledby="x-h1">
           <div class="x-hero__media" id="x-hero-media">
-            <img src="img/sw-hero.jpg" alt="A stack of plain Superwool shawls in tonal solid colours on limestone" fetchpriority="high" />
+            <img src="img/fx-hero.jpg" alt="A model in a plain Superwool shawl against a calm stone wall" fetchpriority="high" />
           </div>
           <div class="x-hero__copy">
             <p class="x-num x-fade">01 &nbsp;·&nbsp; Srinagar, Kashmir · Manufacturer &amp; supplier</p>
@@ -503,6 +534,29 @@
               <div class="x-rv" style="--d:.12s"><b>ii.</b><h3>Made in Srinagar</h3></div>
               <div class="x-rv" style="--d:.24s"><b>iii.</b><h3>Built for the trade</h3></div>
             </div>
+          </div>
+        </section>
+
+        <!-- Lookbook -->
+        <section class="x-sec x-rule" id="lookbook" aria-labelledby="look-h">
+          <div class="x-look__head">
+            <p class="x-num x-rv">The Lookbook</p>
+            <h2 class="x-h2 x-split" id="look-h">Plain Superwool, <em>worn beautifully.</em></h2>
+            <p class="x-body x-rv">How plain Superwool looks once designers make it theirs.</p>
+          </div>
+          <div class="x-look">
+            <figure class="x-look__a">
+              <div class="x-look__frame x-clip"><img src="img/fx-shawl.jpg" alt="A model wearing a plain Superwool shawl in bottle green" loading="lazy" /></div>
+              <figcaption class="x-label x-rv">i — Superwool Shawl, bottle green</figcaption>
+            </figure>
+            <figure class="x-look__b">
+              <div class="x-look__frame x-clip" style="--d:.15s"><img src="img/fx-stole.jpg" alt="A model wearing a plain Superwool stole in dusty rose" loading="lazy" /></div>
+              <figcaption class="x-label x-rv" style="--d:.15s">ii — Superwool Stole, dusty rose</figcaption>
+            </figure>
+            <figure class="x-look__c">
+              <div class="x-look__frame x-clip"><img src="img/fx-designer.jpg" alt="Superwool dress-material fabric laid out on an atelier floor" loading="lazy" /></div>
+              <figcaption class="x-label x-rv">iii — Dress-material fabric, on the atelier floor</figcaption>
+            </figure>
           </div>
         </section>
 
