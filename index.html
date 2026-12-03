@@ -93,12 +93,13 @@
       .x-menu-open .x-burger i:last-child { transform: translateY(-4px) rotate(-45deg); }
       .x-menu { position: fixed; inset: 0; z-index: 49; background: var(--x-paper-2); padding: 110px var(--x-pad) 40px; display: flex; flex-direction: column; justify-content: space-between; visibility: hidden; clip-path: inset(0 0 100% 0); transition: clip-path .8s cubic-bezier(.76,0,.24,1), visibility 0s .8s; }
       .x-menu-open .x-menu { visibility: visible; clip-path: inset(0 0 0 0); transition: clip-path .8s cubic-bezier(.76,0,.24,1); }
+      .x-menu { overflow-y: auto; gap: 32px; }
       .x-menu ol { list-style: none; margin: 0; padding: 0; }
       .x-menu li { overflow: hidden; border-bottom: 1px solid var(--x-rule); }
       .x-menu li a { display: flex; align-items: baseline; gap: 18px; padding: 14px 0; font: 300 clamp(38px, 10vw, 56px)/1.05 var(--x-serif); text-decoration: none; transform: translateY(105%); transition: transform .8s var(--x-ease); }
       .x-menu li a small { font: 500 12px/1 var(--x-sans); letter-spacing: .2em; color: var(--x-gold-text); }
       .x-menu-open .x-menu li a { transform: none; }
-      .x-menu-open .x-menu li:nth-child(1) a { transition-delay: .25s } .x-menu-open .x-menu li:nth-child(2) a { transition-delay: .32s } .x-menu-open .x-menu li:nth-child(3) a { transition-delay: .39s } .x-menu-open .x-menu li:nth-child(4) a { transition-delay: .46s } .x-menu-open .x-menu li:nth-child(5) a { transition-delay: .53s }
+      .x-menu-open .x-menu li:nth-child(1) a { transition-delay: .25s } .x-menu-open .x-menu li:nth-child(2) a { transition-delay: .32s } .x-menu-open .x-menu li:nth-child(3) a { transition-delay: .39s } .x-menu-open .x-menu li:nth-child(4) a { transition-delay: .46s } .x-menu-open .x-menu li:nth-child(5) a { transition-delay: .53s } .x-menu-open .x-menu li:nth-child(6) a { transition-delay: .6s } .x-menu-open .x-menu li:nth-child(7) a { transition-delay: .67s }
       .x-menu__foot { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
       .x-menu-open body { overflow: hidden; }
       @media (max-width: 960px) { .x-nav__links, .x-nav__right .x-btn { display: none; } .x-burger { display: block; } }
@@ -214,6 +215,22 @@
       .x-progress i { position: absolute; inset: 0; background: var(--x-ink); transform-origin: left; transform: scaleX(.2); }
       .x-view { position: fixed; left: 0; top: 0; z-index: 60; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: var(--x-ink); color: var(--x-paper-2); display: grid; place-items: center; font: 600 12px/1 var(--x-sans); letter-spacing: .22em; text-transform: uppercase; pointer-events: none; transform: translate3d(var(--cx), var(--cy), 0) scale(0); transition: transform .45s var(--x-ease); opacity: .94; }
       .x-view.is-on { transform: translate3d(var(--cx), var(--cy), 0) scale(1); }
+
+      /* product features */
+      .x-feat { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 48px; align-items: center; }
+      .x-feat__media { grid-column: 1 / span 6; aspect-ratio: 4 / 5; overflow: hidden; background: #EDE5D6; position: relative; }
+      .x-feat__media img { width: 100%; height: 100%; object-fit: cover; scale: 1.1; translate: 0 var(--py, 0px); }
+      .x-feat__copy { grid-column: 8 / span 5; display: grid; gap: 32px; align-content: center; }
+      .x-feat--flip .x-feat__media { grid-column: 7 / span 6; order: 2; }
+      .x-feat--flip .x-feat__copy { grid-column: 1 / span 5; order: 1; }
+      .x-feat__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--x-ink); }
+      .x-feat__list li { display: grid; grid-template-columns: 48px 1fr; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--x-rule); font: 600 18px/1.45 var(--x-sans); color: var(--x-ink); }
+      .x-feat__list b { font: 600 12px/1 var(--x-sans); letter-spacing: .24em; color: var(--x-gold-text); }
+      @media (max-width: 860px) {
+        .x-feat__media, .x-feat__copy, .x-feat--flip .x-feat__media, .x-feat--flip .x-feat__copy { grid-column: 1 / -1; order: 0; }
+        .x-feat__media { aspect-ratio: 4 / 3; }
+        .x-feat__copy .x-btn { width: 100%; }
+      }
 
       /* craft */
       .x-craft { position: relative; background: var(--x-paper-2); }
@@ -392,6 +409,8 @@
         <a class="x-nav__logo" href="#top" aria-label="KGC — Kayson Global Crafts, back to top"><span class="x-nav__mark"><img src="kgc-logo-kayson.png" alt="" /></span><span>KGC<small>Kayson Global Crafts</small></span></a>
         <ul class="x-nav__links">
           <li><a href="#collection">Range</a></li>
+          <li><a href="#stoles">Stoles</a></li>
+          <li><a href="#fabrics">Fabrics</a></li>
           <li><a href="#craft">Craft</a></li>
           <li><a href="#trade">Trade</a></li>
           <li><a href="#about">About</a></li>
@@ -407,10 +426,12 @@
       <nav class="x-menu" id="x-menu" aria-label="Menu">
         <ol>
           <li><a href="#collection"><small>04</small>Range</a></li>
-          <li><a href="#craft"><small>05</small>Craft</a></li>
-          <li><a href="#trade"><small>06</small>Trade</a></li>
+          <li><a href="#stoles"><small>05</small>Stoles</a></li>
+          <li><a href="#fabrics"><small>06</small>Fabrics</a></li>
+          <li><a href="#craft"><small>07</small>Craft</a></li>
+          <li><a href="#trade"><small>08</small>Trade</a></li>
           <li><a href="#about"><small>03</small>About</a></li>
-          <li><a href="#contact"><small>07</small>Contact</a></li>
+          <li><a href="#contact"><small>09</small>Contact</a></li>
         </ol>
         <div class="x-menu__foot">
           <a class="x-btn" href="#contact"><span>Trade quote</span></a>
@@ -537,15 +558,53 @@
           <div class="x-progress" aria-hidden="true"><i id="x-progress"></i></div>
         </section>
 
-        <!-- 05 Craft -->
+        <!-- 05 Stoles -->
+        <section class="x-sec x-rule" id="stoles" aria-labelledby="stoles-h">
+          <div class="x-feat">
+            <div class="x-feat__media x-clip"><img src="img/sw-stole-detail.jpg" alt="A plain Superwool stole in a solid colour, close up" loading="lazy" /></div>
+            <div class="x-feat__copy">
+              <p class="x-num x-rv">05 &nbsp;·&nbsp; Superwool Stoles</p>
+              <h2 class="x-h2 x-split" id="stoles-h">Stoles, light and <em>plain.</em></h2>
+              <p class="x-body x-rv">Plain Superwool stoles in solid colours — lighter and narrower than a shawl, soft enough to wear every day, and clean enough to embroider, print or label as your own.</p>
+              <ul class="x-feat__list">
+                <li class="x-rv"><b>01</b><span>Solid colours, plain weave</span></li>
+                <li class="x-rv" style="--d:.08s"><b>02</b><span>Fringed or hemmed edges</span></li>
+                <li class="x-rv" style="--d:.16s"><b>03</b><span>Ideal for designer collections and boutique shelves</span></li>
+                <li class="x-rv" style="--d:.24s"><b>04</b><span>Bulk and repeat orders for exporters</span></li>
+              </ul>
+              <p class="x-rv"><a class="x-btn x-mag" href="https://wa.me/919419176883?text=Hello%20KGC%2C%20I%27d%20like%20to%20enquire%20about%20your%20plain%20Superwool%20Stoles." target="_blank" rel="noopener"><span>Enquire about stoles</span></a></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06 Fabrics -->
+        <section class="x-sec x-sec--alt x-rule" id="fabrics" aria-labelledby="fabrics-h">
+          <div class="x-feat x-feat--flip">
+            <div class="x-feat__media x-clip"><img src="img/sw-fabric-detail.jpg" alt="Plain Superwool dress-material fabric, close up" loading="lazy" /></div>
+            <div class="x-feat__copy">
+              <p class="x-num x-rv">06 &nbsp;·&nbsp; Dress-Material Fabrics</p>
+              <h2 class="x-h2 x-split" id="fabrics-h">Fabric by the length, for <em>your</em> designs.</h2>
+              <p class="x-body x-rv">Plain Superwool dress-material fabric for suits, coats, kurtas and winter wear — a fine, even base for fashion designers to cut, tailor and finish their way.</p>
+              <ul class="x-feat__list">
+                <li class="x-rv"><b>01</b><span>Plain solid colours</span></li>
+                <li class="x-rv" style="--d:.08s"><b>02</b><span>Supplied by the length or in bulk</span></li>
+                <li class="x-rv" style="--d:.16s"><b>03</b><span>Colour matching on request</span></li>
+                <li class="x-rv" style="--d:.24s"><b>04</b><span>For designers, boutiques and exporters</span></li>
+              </ul>
+              <p class="x-rv"><a class="x-btn x-mag" href="https://wa.me/919419176883?text=Hello%20KGC%2C%20I%27d%20like%20to%20enquire%20about%20your%20plain%20Superwool%20Dress-Material%20Fabrics." target="_blank" rel="noopener"><span>Enquire about fabrics</span></a></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07 Craft -->
         <section class="x-craft x-rule" id="craft" aria-labelledby="craft-h">
           <div class="x-craft__pin">
             <div class="x-craft__media x-clip" id="x-craft-media" data-step="1">
-              <img src="img/sw-loom.jpg" alt="A weaver's hands on a loom weaving plain wool" loading="lazy" />
+              <img src="img/sw-craft.jpg" alt="Plain charcoal wool on a wooden handloom with a shuttle" loading="lazy" />
               <p class="x-craft__stepno" id="x-craft-no" aria-hidden="true">01</p>
             </div>
             <div class="x-craft__copy">
-              <p class="x-num x-rv">05 &nbsp;·&nbsp; The Craft</p>
+              <p class="x-num x-rv">07 &nbsp;·&nbsp; The Craft</p>
               <h2 class="x-h2 x-split" id="craft-h">Plain, done <em>properly.</em></h2>
               <ol class="x-steps" id="x-steps">
                 <li class="is-on"><b>01</b><h3>Yarn</h3><p>Fine Superwool yarn, chosen for a soft hand and even colour.</p></li>
@@ -557,11 +616,11 @@
           </div>
         </section>
 
-        <!-- 06 Trade -->
+        <!-- 08 Trade -->
         <section class="x-sec x-rule" id="trade" aria-labelledby="whole-h">
           <div class="x-whole">
             <div class="x-whole__lead">
-              <p class="x-num x-rv">06 &nbsp;·&nbsp; For the Trade</p>
+              <p class="x-num x-rv">08 &nbsp;·&nbsp; For the Trade</p>
               <h2 class="x-h2 x-split" id="whole-h">For fashion designers, boutiques and <em>exporters.</em></h2>
             </div>
             <div class="x-pillars">
@@ -588,11 +647,11 @@
           </div>
         </section>
 
-        <!-- 07 Contact -->
+        <!-- 09 Contact -->
         <section class="x-sec x-sec--alt x-rule" id="contact" aria-labelledby="contact-h">
           <div class="x-contact">
             <div class="x-contact__info">
-              <p class="x-num x-rv">07 &nbsp;·&nbsp; Contact</p>
+              <p class="x-num x-rv">09 &nbsp;·&nbsp; Contact</p>
               <h2 class="x-h2 x-split" id="contact-h">Let's talk <em>trade.</em></h2>
               <dl class="x-dl x-rv">
                 <div><dt>CEO</dt><dd>H.B. Ahmed</dd></div>
@@ -820,7 +879,7 @@
 
         /* scroll-driven loop: nav, parallax, marquee, craft */
         var marquee = $("#x-marquee"), set = $(".x-marquee__set", marquee);
-        var heroMedia = $("#x-hero-media"), cardImgs = $$(".x-card__media img");
+        var heroMedia = $("#x-hero-media"), cardImgs = $$(".x-card__media img, .x-feat__media img");
         var lastY = win.scrollY, vel = 0, mx = 0, lastT = performance.now();
         function frame(t) {
           var dt = Math.min(64, t - lastT); lastT = t;
