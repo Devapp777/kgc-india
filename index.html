@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KGC India · Luxury Kashmiri Pashmina Shawls, Stoles &amp; Scarves</title>
+    <meta name="description" content="KGC India manufactures and exports luxury Kashmiri pashmina and fine-wool shawls, stoles, scarves and embroidered dress materials, hand-finished by Kashmiri artisans. Wholesale and private label enquiries welcome." />
+    <meta name="theme-color" content="#F7F2E9" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KGC India" />
+    <meta property="og:title" content="KGC India · Luxury Kashmiri Pashmina Shawls, Stoles &amp; Scarves" />
+    <meta property="og:description" content="Fine-wool and pashmina shawls, scarves, stoles and dress materials, hand-finished by Kashmiri artisans and made to export standard." />
+    <meta property="og:image" content="https://devapp777.github.io/kgc-india/img/kgc-hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="kgc-logo-transparent.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Manrope:wght@400;500;600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <script>document.documentElement.classList.add("x-js");try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("kgc-loaded"))document.documentElement.classList.add("x-loading")}catch(e){}</script>
+    <style>
+      :root {
+        --x-paper: #F7F2E9; --x-paper-2: #FBF8F2; --x-ink: #1C1A17; --x-ink-2: #5A5248;
+        --x-gold: #A8742A; --x-gold-text: #8A5E1F; --x-red: #8C3B2A; --x-rule: rgba(28,26,23,.16); --x-field: #7A6F62;
+        --x-serif: "Cormorant Garamond", "Times New Roman", serif;
+        --x-sans: "Manrope", var(--sans), system-ui, sans-serif;
+        --x-pad: clamp(20px, 5vw, 72px);
+        --x-ease: cubic-bezier(.22,.8,.2,1);
+        color-scheme: light;
+      }
+      html, body { background: var(--x-paper) !important; color: var(--x-ink) !important; }
+      body { font: 400 16px/1.65 var(--x-sans); }
+      .x-site { overflow-x: clip; }
+      .x-site ::selection { background: var(--x-gold); color: var(--x-paper-2); }
+      .x-site :focus-visible { outline: 1px solid var(--x-gold); outline-offset: 4px; border-radius: 0; }
+      .x-label { font: 500 12px/1.4 var(--x-sans); letter-spacing: .22em; text-transform: uppercase; color: var(--x-ink-2); }
+      .x-num { font: 500 12px/1 var(--x-sans); letter-spacing: .2em; color: var(--x-gold-text); display: flex; align-items: center; gap: 14px; }
+      .x-num::after { content: ""; width: 48px; height: 1px; background: currentColor; opacity: .6; }
+      .x-h2 { font: 300 clamp(40px, 6vw, 84px)/1.02 var(--x-serif); letter-spacing: -.01em; margin: 0; }
+      .x-h2 em, .x-h1 em { font-style: italic; color: var(--x-gold-text); }
+      .x-body { font-size: 17px; line-height: 1.75; color: var(--x-ink-2); max-width: 36em; }
+      .x-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+      /* buttons */
+      .x-btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 0 28px; border: 1px solid var(--x-ink); background: var(--x-ink); color: var(--x-paper-2); font: 600 12px/1 var(--x-sans); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; cursor: pointer; border-radius: 2px; transition: background .4s var(--x-ease), color .4s var(--x-ease), border-color .4s; will-change: transform; }
+      .x-btn:hover { background: var(--x-gold); border-color: var(--x-gold); color: var(--x-ink); }
+      .x-btn--ghost { background: transparent; color: var(--x-ink); }
+      .x-btn--ghost:hover { background: var(--x-ink); border-color: var(--x-ink); color: var(--x-paper-2); }
+      .x-btn span { display: inline-block; pointer-events: none; }
+      .x-tlink { font: 600 12px/1 var(--x-sans); letter-spacing: .2em; text-transform: uppercase; color: var(--x-ink); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; position: relative; }
+      .x-tlink::after { content: ""; position: absolute; left: 0; right: 0; bottom: 10px; height: 1px; background: var(--x-gold); transform-origin: right; transition: transform .5s var(--x-ease); }
+      .x-tlink:hover::after { transform: scaleX(0); }
+
+      /* loader */
+      .x-loader { display: none; }
+      .x-loading .x-loader { display: grid; position: fixed; inset: 0; z-index: 100; background: var(--x-paper); place-items: center; transition: transform 1s cubic-bezier(.76,0,.24,1); }
+      .x-loader.is-up { transform: translateY(-100%); }
+      .x-loader__mark { position: relative; width: 120px; height: 127px; }
+      .x-loader svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .x-loader path { fill: none; stroke: var(--x-gold); stroke-width: 1.4; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: x-draw 1.5s var(--x-ease) .15s forwards; }
+      .x-loader path + path { animation-delay: .6s; }
+      .x-loader img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; clip-path: inset(0 0 100% 0); animation: x-logo .9s var(--x-ease) 1.3s forwards; }
+      @keyframes x-draw { to { stroke-dashoffset: 0; } }
+      @keyframes x-logo { to { opacity: 1; clip-path: inset(0 0 0 0); } }
+      .x-loading body { overflow: hidden; }
+
+      /* nav */
+      .x-nav { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px var(--x-pad); border-bottom: 1px solid transparent; transition: background .5s, border-color .5s, padding .5s; }
+      .x-nav.is-solid { background: rgba(251,248,242,.97); border-color: var(--x-rule); padding-block: 8px; }
+      .x-nav__logo { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; }
+      .x-nav__logo img { width: 40px; height: 42px; object-fit: contain; }
+      .x-nav__logo span { font: 500 20px/1 var(--x-serif); letter-spacing: .18em; }
+      .x-nav__links { display: flex; gap: clamp(18px, 2.6vw, 40px); list-style: none; margin: 0; padding: 0; }
+      .x-nav__links a { font: 500 12px/1 var(--x-sans); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; padding: 16px 0; position: relative; }
+      .x-nav__links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 10px; height: 1px; background: var(--x-gold); transform: scaleX(0); transform-origin: left; transition: transform .5s var(--x-ease); }
+      .x-nav__links a:hover::after, .x-nav__links a.is-on::after { transform: scaleX(1); }
+      .x-nav__right { display: flex; align-items: center; gap: 10px; }
+      .x-nav .x-btn { min-height: 44px; padding: 0 20px; }
+      .x-icon { width: 44px; height: 44px; display: inline-grid; place-items: center; border: 1px solid var(--x-rule); border-radius: 50%; color: var(--x-ink); transition: border-color .3s, color .3s; }
+      .x-icon:hover { border-color: var(--x-gold); color: var(--x-gold-text); }
+      .x-icon svg { width: 19px; height: 19px; }
+      .x-burger { display: none; width: 44px; height: 44px; background: none; border: 0; padding: 0; cursor: pointer; position: relative; z-index: 2; }
+      .x-burger i { position: absolute; left: 11px; right: 11px; height: 1px; background: var(--x-ink); transition: transform .5s var(--x-ease); }
+      .x-burger i:first-child { top: 18px; } .x-burger i:last-child { top: 26px; }
+      .x-menu-open .x-burger i:first-child { transform: translateY(4px) rotate(45deg); }
+      .x-menu-open .x-burger i:last-child { transform: translateY(-4px) rotate(-45deg); }
+      .x-menu { position: fixed; inset: 0; z-index: 49; background: var(--x-paper-2); padding: 110px var(--x-pad) 40px; display: flex; flex-direction: column; justify-content: space-between; visibility: hidden; clip-path: inset(0 0 100% 0); transition: clip-path .8s cubic-bezier(.76,0,.24,1), visibility 0s .8s; }
+      .x-menu-open .x-menu { visibility: visible; clip-path: inset(0 0 0 0); transition: clip-path .8s cubic-bezier(.76,0,.24,1); }
+      .x-menu ol { list-style: none; margin: 0; padding: 0; }
+      .x-menu li { overflow: hidden; border-bottom: 1px solid var(--x-rule); }
+      .x-menu li a { display: flex; align-items: baseline; gap: 18px; padding: 14px 0; font: 300 clamp(38px, 10vw, 56px)/1.05 var(--x-serif); text-decoration: none; transform: translateY(105%); transition: transform .8s var(--x-ease); }
+      .x-menu li a small { font: 500 12px/1 var(--x-sans); letter-spacing: .2em; color: var(--x-gold-text); }
+      .x-menu-open .x-menu li a { transform: none; }
+      .x-menu-open .x-menu li:nth-child(1) a { transition-delay: .25s } .x-menu-open .x-menu li:nth-child(2) a { transition-delay: .32s } .x-menu-open .x-menu li:nth-child(3) a { transition-delay: .39s } .x-menu-open .x-menu li:nth-child(4) a { transition-delay: .46s } .x-menu-open .x-menu li:nth-child(5) a { transition-delay: .53s }
+      .x-menu__foot { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .x-menu-open body { overflow: hidden; }
+      @media (max-width: 960px) { .x-nav__links, .x-nav__right .x-btn { display: none; } .x-burger { display: block; } }
+
+      /* hero */
+      .x-hero { position: relative; min-height: 100svh; display: grid; align-items: end; overflow: hidden; background: var(--x-paper-2); }
+      .x-hero__media { position: absolute; inset: 0; will-change: transform; }
+      .x-hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 68% 50%; animation: x-burns 14s ease-out both; }
+      @keyframes x-burns { from { transform: scale(1.12); } to { transform: scale(1.02); } }
+      .x-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(251,248,242,.86) 0%, rgba(251,248,242,.55) 38%, rgba(251,248,242,0) 62%); pointer-events: none; }
+      .x-hero__copy { position: relative; z-index: 2; padding: 140px var(--x-pad) clamp(56px, 9vh, 104px); max-width: 860px; }
+      .x-h1 { font: 300 clamp(48px, 8.2vw, 124px)/.98 var(--x-serif); letter-spacing: -.015em; margin: 22px 0 28px; }
+      .x-line { display: block; overflow: hidden; padding-bottom: .06em; }
+      .x-line > span { display: inline-block; }
+      .x-h1 em { position: relative; display: inline-block; }
+      .x-h1 em::after { content: ""; position: absolute; left: 2%; right: 4%; bottom: .06em; height: 2px; background: var(--x-gold); transform-origin: left; }
+      .x-hero__sub { font-size: 17px; line-height: 1.7; color: var(--x-ink-2); max-width: 30em; margin-bottom: 36px; }
+      .x-hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+      .x-hero__scroll { position: absolute; z-index: 2; right: var(--x-pad); bottom: 40px; writing-mode: vertical-rl; display: flex; align-items: center; gap: 14px; }
+      .x-hero__scroll::after { content: ""; width: 1px; height: 64px; background: var(--x-ink); transform-origin: top; animation: x-tick 2.4s var(--x-ease) infinite; }
+      @keyframes x-tick { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+      .x-js .x-hero .x-line > span { transform: translateY(110%); }
+      .x-js .x-hero .x-fade { opacity: 0; transform: translateY(14px); }
+      .x-js .x-hero .x-h1 em::after { transform: scaleX(0); }
+      .x-ready .x-hero .x-line > span { transform: none; transition: transform 1.3s var(--x-ease); }
+      .x-ready .x-hero .x-line:nth-child(2) > span { transition-delay: .12s; } .x-ready .x-hero .x-line:nth-child(3) > span { transition-delay: .24s; }
+      .x-ready .x-hero .x-fade { opacity: 1; transform: none; transition: opacity 1.2s var(--x-ease) .55s, transform 1.2s var(--x-ease) .55s; }
+      .x-ready .x-hero .x-fade + .x-fade { transition-delay: .7s; }
+      .x-ready .x-hero .x-h1 em::after { transform: scaleX(1); transition: transform 2.2s var(--x-ease) 1.1s; }
+      @media (max-width: 760px) {
+        .x-hero { min-height: 0; align-items: start; display: block; padding-top: 96px; }
+        .x-hero::before { display: none; }
+        .x-hero__copy { padding: 24px var(--x-pad) 36px; }
+        .x-hero__media { position: relative; height: 62svh; overflow: hidden; }
+        .x-hero__media img { object-position: 72% 50%; }
+        .x-hero__scroll { display: none; }
+        .x-hero__ctas .x-btn { flex: 1 1 100%; }
+      }
+
+      /* sections */
+      .x-sec { padding: clamp(96px, 14vw, 200px) var(--x-pad); position: relative; }
+      .x-sec--alt { background: var(--x-paper-2); }
+      .x-rule { border-top: 1px solid var(--x-rule); }
+
+      /* reveals */
+      .x-w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+      .x-w > span { display: inline-block; }
+      .x-js .x-split:not(.is-in) .x-w > span { transform: translateY(108%); }
+      .x-split.is-in .x-w > span { transition: transform 1.1s var(--x-ease); transition-delay: var(--d, 0s); }
+      .x-js .x-rv { opacity: 0; transform: translateY(24px); transition: opacity 1.1s var(--x-ease), transform 1.1s var(--x-ease); transition-delay: var(--d, 0s); }
+      .x-rv.is-in { opacity: 1; transform: none; }
+      .x-js .x-clip { clip-path: inset(100% 0 0 0); transition: clip-path 1.4s cubic-bezier(.76,0,.24,1); transition-delay: var(--d, 0s); }
+      .x-clip.is-in { clip-path: inset(0 0 0 0); }
+      .x-par { overflow: hidden; }
+      .x-par img { transform: translate3d(0, var(--py, 0px), 0) scale(1.14); will-change: transform; }
+
+      /* marquee */
+      .x-marquee { border-block: 1px solid var(--x-rule); padding: clamp(22px, 3vw, 36px) 0; overflow: hidden; background: var(--x-paper-2); }
+      .x-marquee__track { display: flex; width: max-content; will-change: transform; }
+      .x-marquee__set { display: flex; align-items: center; flex-shrink: 0; white-space: nowrap; }
+      .x-marquee__set span { font: italic 400 clamp(44px, 7vw, 104px)/1 var(--x-serif); padding: 0 .28em; }
+      .x-marquee__set .o { color: var(--x-ink); }
+      .x-marquee__set .g { color: var(--x-gold); }
+      .x-marquee__set i { width: 9px; height: 9px; border-radius: 50%; background: var(--x-red); flex-shrink: 0; }
+
+      /* about */
+      .x-about { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 48px; }
+      .x-about__side { grid-column: 1 / span 3; display: flex; flex-direction: column; gap: 40px; }
+      .x-about__main { grid-column: 5 / span 8; display: grid; gap: 40px; }
+      .x-about__logo { width: 92px; opacity: .95; }
+      .x-pillars { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--x-rule); margin-top: clamp(24px, 6vw, 80px); }
+      .x-pillars > div { padding: 32px 32px 8px 0; }
+      .x-pillars > div + div { border-left: 1px solid var(--x-rule); padding-left: 32px; }
+      .x-pillars b { display: block; font: italic 400 18px/1 var(--x-serif); color: var(--x-gold-text); margin-bottom: 18px; }
+      .x-pillars h3 { font: 400 clamp(24px, 2.4vw, 32px)/1.15 var(--x-serif); }
+      @media (max-width: 860px) {
+        .x-about__side, .x-about__main { grid-column: 1 / -1; }
+        .x-about__side { flex-direction: row; justify-content: space-between; align-items: center; }
+        .x-about__logo { width: 64px; }
+        .x-pillars { grid-template-columns: 1fr; }
+        .x-pillars > div, .x-pillars > div + div { padding: 24px 0; border-left: 0; }
+        .x-pillars > div + div { border-top: 1px solid var(--x-rule); }
+      }
+
+      /* collection */
+      .x-coll { padding: clamp(96px, 14vw, 200px) 0; }
+      .x-coll__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 32px; padding: 0 var(--x-pad); margin-bottom: clamp(40px, 6vw, 72px); }
+      .x-coll__head > div { display: grid; gap: 28px; }
+      .x-coll__ctrl { display: flex; align-items: center; gap: 20px; }
+      .x-arrow { width: 52px; height: 52px; border: 1px solid var(--x-ink); border-radius: 50%; background: none; color: var(--x-ink); cursor: pointer; display: grid; place-items: center; transition: background .3s, color .3s; }
+      .x-arrow:hover { background: var(--x-ink); color: var(--x-paper-2); }
+      .x-arrow svg { width: 18px; height: 18px; }
+      .x-track { display: flex; gap: clamp(16px, 2vw, 28px); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--x-pad); padding: 0 var(--x-pad) 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+      .x-track::-webkit-scrollbar { display: none; }
+      .x-track.is-drag { scroll-snap-type: none; cursor: grabbing; }
+      .x-track.is-drag a { pointer-events: none; }
+      .x-card { flex: 0 0 clamp(270px, 28vw, 400px); scroll-snap-align: start; display: flex; flex-direction: column; gap: 22px; user-select: none; }
+      .x-card__media { aspect-ratio: 4 / 5; overflow: hidden; background: #EDE5D6; position: relative; }
+      .x-card__media img { width: 100%; height: 100%; object-fit: cover; scale: 1.1; translate: 0 var(--py, 0px); transition: scale 1.6s var(--x-ease); -webkit-user-drag: none; }
+      .x-card:hover .x-card__media img { scale: 1.16; }
+      .x-field [aria-invalid="true"] { border-color: var(--x-red); }
+      .x-card__type { display: grid; place-content: center; text-align: center; gap: 16px; background: var(--x-paper-2); border: 1px solid var(--x-gold); outline: 1px solid var(--x-gold); outline-offset: -12px; }
+      .x-card__type span { font: italic 300 clamp(72px, 8vw, 116px)/1 var(--x-serif); color: var(--x-gold-text); transition: transform 1.6s var(--x-ease); }
+      .x-card:hover .x-card__type span { transform: scale(1.06); }
+      .x-card__type p { font: italic 400 19px/1.4 var(--x-serif); color: var(--x-ink-2); max-width: 14em; margin: 0 auto; }
+      .x-card__body { display: grid; gap: 8px; }
+      .x-card__body h3 { font: 400 clamp(26px, 2.4vw, 32px)/1.1 var(--x-serif); }
+      .x-card__body p { color: var(--x-ink-2); font-size: 15px; }
+      .x-card__idx { display: flex; justify-content: space-between; }
+      .x-progress { margin: 40px var(--x-pad) 0; height: 1px; background: var(--x-rule); position: relative; }
+      .x-progress i { position: absolute; inset: 0; background: var(--x-ink); transform-origin: left; transform: scaleX(.2); }
+      .x-view { position: fixed; left: 0; top: 0; z-index: 60; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: var(--x-ink); color: var(--x-paper-2); display: grid; place-items: center; font: 600 12px/1 var(--x-sans); letter-spacing: .22em; text-transform: uppercase; pointer-events: none; transform: translate3d(var(--cx), var(--cy), 0) scale(0); transition: transform .45s var(--x-ease); opacity: .94; }
+      .x-view.is-on { transform: translate3d(var(--cx), var(--cy), 0) scale(1); }
+
+      /* craft */
+      .x-craft { position: relative; background: var(--x-paper-2); }
+      .x-craft__pin { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
+      .x-craft__media { position: relative; overflow: hidden; }
+      .x-craft__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.6s var(--x-ease), object-position 1.6s var(--x-ease); }
+      .x-craft__media[data-step="1"] img { transform: scale(1.04); }
+      .x-craft__media[data-step="2"] img { transform: scale(1.12) translateX(-2%); }
+      .x-craft__media[data-step="3"] img { transform: scale(1.2) translate(-3%, 2%); }
+      .x-craft__media[data-step="4"] img { transform: scale(1.08) translateX(1%); }
+      .x-craft__stepno { position: absolute; left: 0; bottom: 0; padding: 14px 28px 10px 24px; background: var(--x-paper-2); font: italic 300 clamp(64px, 8vw, 120px)/1 var(--x-serif); color: var(--x-gold-text); }
+      .x-craft__copy { padding: clamp(96px, 12vh, 140px) var(--x-pad) 64px; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+      .x-steps { list-style: none; margin: 0; padding: 0 0 0 28px; position: relative; }
+      .x-steps::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--x-rule); }
+      .x-steps::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--x-gold); transform-origin: top; transform: scaleY(var(--p, 0)); }
+      .x-steps li { padding: 18px 0; border-bottom: 1px solid var(--x-rule); display: grid; grid-template-columns: 44px 1fr; column-gap: 12px; opacity: .38; transition: opacity .6s var(--x-ease); }
+      .x-steps li:last-child { border-bottom: 0; }
+      .x-steps li.is-on { opacity: 1; }
+      .x-steps b { font: 500 12px/2.6 var(--x-sans); letter-spacing: .16em; color: var(--x-gold-text); }
+      .x-steps h3 { font: 400 clamp(26px, 2.6vw, 36px)/1.15 var(--x-serif); }
+      .x-steps p { grid-column: 2; color: var(--x-ink-2); max-height: 0; overflow: hidden; transition: max-height .8s var(--x-ease), margin .8s var(--x-ease); }
+      .x-steps li.is-on p { max-height: 6em; margin-top: 8px; }
+      @media (min-width: 961px) {
+        .x-craft.is-pinned { height: 340vh; }
+        .x-craft.is-pinned .x-craft__pin { position: sticky; top: 0; height: 100vh; }
+      }
+      @media (max-width: 960px) {
+        .x-craft__pin { grid-template-columns: 1fr; }
+        .x-craft__media { aspect-ratio: 4 / 3; }
+        .x-craft__copy { padding: 72px var(--x-pad); }
+        .x-steps li { opacity: 1; }
+        .x-steps p { max-height: none; margin-top: 8px; }
+        .x-steps::after { display: none; }
+      }
+
+      /* wholesale */
+      .x-whole { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; }
+      .x-whole__lead { grid-column: 1 / span 5; display: grid; gap: 32px; align-content: start; }
+      .x-whole__list { grid-column: 7 / span 6; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--x-ink); }
+      .x-whole__list li { display: grid; grid-template-columns: 64px 1fr; align-items: baseline; padding: 24px 0; border-bottom: 1px solid var(--x-rule); }
+      .x-whole__list b { font: 500 12px/1 var(--x-sans); letter-spacing: .16em; color: var(--x-gold-text); }
+      .x-whole__list span { font: 400 clamp(26px, 2.8vw, 38px)/1.15 var(--x-serif); }
+      .x-marks { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; border-top: 1px solid var(--x-rule); padding-top: clamp(40px, 6vw, 72px); }
+      .x-marks span { font: italic 300 clamp(56px, 11vw, 168px)/.95 var(--x-serif); color: transparent; -webkit-text-stroke: 1px var(--x-ink); transition: color .8s var(--x-ease), -webkit-text-stroke-color .8s; }
+      .x-marks span:hover { color: var(--x-gold); -webkit-text-stroke-color: var(--x-gold); }
+      @media (max-width: 860px) { .x-whole__lead, .x-whole__list { grid-column: 1 / -1; } }
+
+      /* contact */
+      .x-contact { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; }
+      .x-contact__info { grid-column: 1 / span 5; display: grid; gap: 40px; align-content: start; }
+      .x-dl { margin: 0; display: grid; border-top: 1px solid var(--x-rule); }
+      .x-dl > div { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--x-rule); align-items: baseline; }
+      .x-dl dt { font: 500 12px/1.4 var(--x-sans); letter-spacing: .2em; text-transform: uppercase; color: var(--x-ink-2); }
+      .x-dl dd { margin: 0; font: 400 24px/1.3 var(--x-serif); }
+      .x-dl a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; background: linear-gradient(var(--x-gold), var(--x-gold)) 0 100% / 100% 1px no-repeat; padding-bottom: 2px; }
+      .x-form { grid-column: 7 / span 6; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 20px; background: var(--x-paper-2); border: 1px solid var(--x-rule); padding: clamp(24px, 4vw, 48px); }
+      .x-field { display: grid; gap: 8px; }
+      .x-field--full { grid-column: 1 / -1; }
+      .x-field label { font: 600 12px/1.4 var(--x-sans); letter-spacing: .2em; text-transform: uppercase; color: var(--x-ink-2); }
+      .x-field input, .x-field select, .x-field textarea { width: 100%; min-height: 50px; padding: 12px 14px; font: 400 16px/1.4 var(--x-sans); color: var(--x-ink); background: #FFFDF8; border: 1px solid var(--x-field); border-radius: 2px; appearance: none; transition: border-color .3s, box-shadow .3s; }
+      .x-field textarea { min-height: 130px; resize: vertical; }
+      .x-field select { background-image: linear-gradient(45deg, transparent 50%, var(--x-ink) 50%), linear-gradient(-45deg, transparent 50%, var(--x-ink) 50%); background-position: calc(100% - 20px) 22px, calc(100% - 15px) 22px; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 40px; }
+      .x-field input:focus, .x-field select:focus, .x-field textarea:focus { outline: none; border-color: var(--x-gold); box-shadow: 0 0 0 3px rgba(168,116,42,.18); }
+      .x-form__foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; }
+      .x-form__foot p { font-size: 13px; color: var(--x-ink-2); max-width: 22em; }
+      @media (max-width: 860px) { .x-contact__info, .x-form { grid-column: 1 / -1; } }
+      @media (max-width: 560px) { .x-form { grid-template-columns: 1fr; } .x-dl > div { grid-template-columns: 1fr; gap: 6px; } .x-form__foot .x-btn { width: 100%; } }
+
+      /* footer */
+      .x-foot { border-top: 1px solid var(--x-rule); padding: 64px var(--x-pad) 40px; display: grid; grid-template-columns: auto 1fr auto; gap: 32px 48px; align-items: end; }
+      .x-foot img { width: 96px; }
+      .x-foot p { color: var(--x-ink-2); font-size: 14px; }
+      .x-foot__line { font: italic 400 22px/1.35 var(--x-serif) !important; color: var(--x-ink) !important; max-width: 24em; margin-bottom: 8px !important; }
+      .x-foot__base { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; border-top: 1px solid var(--x-rule); }
+      @media (max-width: 760px) { .x-foot { grid-template-columns: 1fr; } }
+
+      /* floating whatsapp */
+      .x-wa { position: fixed; right: 20px; bottom: 20px; z-index: 40; width: 58px; height: 58px; border-radius: 50%; background: var(--x-ink); color: var(--x-paper-2); display: grid; place-items: center; text-decoration: none; transition: background .3s, transform .4s var(--x-ease); }
+      .x-wa:hover { background: var(--x-gold); color: var(--x-ink); transform: scale(1.06); }
+      .x-wa svg { width: 25px; height: 25px; }
+      .x-wa::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--x-gold); animation: x-pulse 2.8s ease-out infinite; }
+      @keyframes x-pulse { from { transform: scale(1); opacity: .9; } to { transform: scale(1.7); opacity: 0; } }
+
+      /* cursor */
+      .x-dot { display: none; }
+      @media (hover: hover) and (pointer: fine) {
+        .x-cursor, .x-cursor a, .x-cursor button { cursor: none; }
+        .x-cursor input, .x-cursor textarea, .x-cursor select { cursor: auto; }
+        .x-cursor .x-dot { display: block; position: fixed; left: 0; top: 0; z-index: 101; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--x-gold); pointer-events: none; transform: translate3d(var(--dx, -50px), var(--dy, -50px), 0); transition: width .3s var(--x-ease), height .3s var(--x-ease), margin .3s var(--x-ease), opacity .3s; }
+        .x-cursor .x-dot.is-link { width: 36px; height: 36px; margin: -18px 0 0 -18px; background: rgba(168,116,42,.22); }
+        .x-cursor .x-dot.is-hidden { opacity: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .x-site *, .x-site *::before, .x-site *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+        .x-js .x-split .x-w > span, .x-js .x-hero .x-line > span { transform: none !important; }
+        .x-js .x-rv, .x-js .x-hero .x-fade { opacity: 1 !important; transform: none !important; }
+        .x-js .x-clip { clip-path: none !important; }
+        .x-js .x-hero .x-h1 em::after { transform: none !important; }
+        .x-par img { transform: none !important; }
+        .x-hero__media img { transform: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="x-site" id="top">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="x-wa-ico" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.9 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8z"/><path fill="currentColor" d="M9.1 7.3c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-1.9-.9c-.3-.1-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.5-1.8-.2-.3 0-.4.1-.5l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2z"/></symbol>
+      </svg>
+
+      <div class="x-loader" aria-hidden="true">
+        <div class="x-loader__mark">
+          <svg viewBox="0 0 586 619">
+            <path pathLength="1" d="M300 70 C250 60 205 110 195 175 C182 250 215 300 270 302 C330 304 360 260 340 215 C322 175 300 150 292 110 C285 85 300 70 330 72 C370 75 385 110 370 130 C358 145 340 140 345 125" />
+            <path pathLength="1" d="M300 95 C265 90 228 130 220 180 C212 240 238 282 280 284 C320 286 340 255 325 222" />
+          </svg>
+          <img src="kgc-logo-transparent.png" alt="" />
+        </div>
+      </div>
+
+      <header class="x-nav" id="x-nav">
+        <a class="x-nav__logo" href="#top" aria-label="KGC India, back to top"><img src="kgc-logo-transparent.png" alt="" /><span>KGC</span></a>
+        <ul class="x-nav__links">
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#craft">Craft</a></li>
+          <li><a href="#wholesale">Wholesale</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="x-nav__right">
+          <a class="x-btn x-mag" href="#contact"><span>Enquire</span></a>
+          <a class="x-icon" href="https://wa.me/919419176883" target="_blank" rel="noopener" aria-label="Chat with KGC India on WhatsApp"><svg aria-hidden="true"><use href="#x-wa-ico"/></svg></a>
+          <button class="x-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="x-menu"><i></i><i></i></button>
+        </div>
+      </header>
+
+      <nav class="x-menu" id="x-menu" aria-label="Menu">
+        <ol>
+          <li><a href="#collection"><small>04</small>Collection</a></li>
+          <li><a href="#craft"><small>05</small>Craft</a></li>
+          <li><a href="#wholesale"><small>06</small>Wholesale</a></li>
+          <li><a href="#about"><small>03</small>About</a></li>
+          <li><a href="#contact"><small>07</small>Contact</a></li>
+        </ol>
+        <div class="x-menu__foot">
+          <a class="x-btn" href="#contact"><span>Enquire</span></a>
+          <a class="x-btn x-btn--ghost" href="https://wa.me/919419176883" target="_blank" rel="noopener"><span>WhatsApp</span></a>
+        </div>
+      </nav>
+
+      <main>
+        <!-- 01 Hero -->
+        <section class="x-hero" aria-labelledby="x-h1">
+          <div class="x-hero__media" id="x-hero-media">
+            <img src="img/kgc-hero.jpg" alt="An ivory pashmina with sozni-embroidered paisley borders, folded over a limestone ledge" fetchpriority="high" />
+          </div>
+          <div class="x-hero__copy">
+            <p class="x-num x-fade">01 &nbsp;·&nbsp; Srinagar, Kashmir · Since generations of looms</p>
+            <h1 class="x-h1" id="x-h1">
+              <span class="x-line"><span>Woven in <em>Kashmir.</em></span></span>
+              <span class="x-line"><span>Worn across</span></span>
+              <span class="x-line"><span>the world.</span></span>
+            </h1>
+            <div class="x-fade">
+              <p class="x-hero__sub">Fine-wool and pashmina shawls, scarves, stoles and dress materials, hand-finished by Kashmiri artisans and made to export standard.</p>
+              <div class="x-hero__ctas">
+                <a class="x-btn x-mag" href="#collection"><span>Explore the collection</span></a>
+                <a class="x-btn x-btn--ghost x-mag" href="#contact"><span>Wholesale enquiry</span></a>
+              </div>
+            </div>
+          </div>
+          <p class="x-hero__scroll x-label" aria-hidden="true">Scroll</p>
+        </section>
+
+        <!-- 02 Marquee -->
+        <div class="x-marquee" role="img" aria-label="Pashmina, Kani, Sozni, Tilla, Aari, Jamawar. Hand-loomed in Kashmir.">
+          <div class="x-marquee__track" id="x-marquee" aria-hidden="true">
+            <div class="x-marquee__set">
+              <span class="o">Pashmina</span><i></i><span class="g">Kani</span><i></i><span class="o">Sozni</span><i></i><span class="g">Tilla</span><i></i><span class="o">Aari</span><i></i><span class="g">Jamawar</span><i></i><span class="o">Hand-loomed in Kashmir</span><i></i>
+            </div>
+            <div class="x-marquee__set">
+              <span class="o">Pashmina</span><i></i><span class="g">Kani</span><i></i><span class="o">Sozni</span><i></i><span class="g">Tilla</span><i></i><span class="o">Aari</span><i></i><span class="g">Jamawar</span><i></i><span class="o">Hand-loomed in Kashmir</span><i></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 About -->
+        <section class="x-sec" id="about" aria-labelledby="about-h">
+          <div class="x-about">
+            <div class="x-about__side">
+              <p class="x-num x-rv">03 &nbsp;·&nbsp; The House</p>
+              <img class="x-about__logo x-rv" src="kgc-logo-transparent.png" alt="" loading="lazy" style="--d:.15s" />
+            </div>
+            <div class="x-about__main">
+              <h2 class="x-h2 x-split" id="about-h">A house of <em>Kashmiri</em> craft.</h2>
+              <p class="x-body x-rv">KGC India manufactures luxury Kashmiri textiles — pashmina and fine-wool shawls, stoles, scarves and embroidered dress materials. Every piece passes through the hands of weavers and embroiderers in the Valley, then through our own quality checks before it is packed for buyers in India and abroad.</p>
+            </div>
+            <div class="x-pillars">
+              <div class="x-rv"><b>i.</b><h3>Hand-finished in Kashmir</h3></div>
+              <div class="x-rv" style="--d:.12s"><b>ii.</b><h3>Export-quality checks</h3></div>
+              <div class="x-rv" style="--d:.24s"><b>iii.</b><h3>Wholesale &amp; private label</h3></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 Collection -->
+        <section class="x-coll x-sec--alt x-rule" id="collection" aria-labelledby="coll-h">
+          <div class="x-coll__head">
+            <div>
+              <p class="x-num x-rv">04 &nbsp;·&nbsp; The Collection</p>
+              <h2 class="x-h2 x-split" id="coll-h">Five ways to wear <em>the Valley.</em></h2>
+            </div>
+            <div class="x-coll__ctrl">
+              <p class="x-label">Drag or swipe</p>
+              <button class="x-arrow" type="button" data-dir="-1" aria-label="Previous pieces"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+              <button class="x-arrow" type="button" data-dir="1" aria-label="Next pieces"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+            </div>
+          </div>
+          <div class="x-track" id="x-track" tabindex="0" aria-label="Collection, scroll sideways">
+            <article class="x-card">
+              <div class="x-card__media x-card__type x-clip"><span aria-hidden="true">Sozni</span><p>Featherlight warmth, hand-embroidered borders.</p></div>
+              <div class="x-card__body">
+                <p class="x-card__idx x-label"><span>Pashmina Shawls</span><span>01</span></p>
+                <h3>Embroidered Pashmina</h3>
+                <p>Sozni needlework on pure pashmina.</p>
+                <a class="x-tlink" href="https://wa.me/919419176883?text=Hello%20KGC%20India%2C%20I%27m%20interested%20in%20Embroidered%20Pashmina." target="_blank" rel="noopener">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="x-card">
+              <div class="x-card__media x-clip" style="--d:.1s"><img src="img/kgc-kani.jpg" alt="A Kani Jamawar shawl with woven paisley pattern" loading="lazy" /></div>
+              <div class="x-card__body">
+                <p class="x-card__idx x-label"><span>Shawls</span><span>02</span></p>
+                <h3>Kani Jamawar Shawls</h3>
+                <p>Woven paisley, line by line, on the kani loom.</p>
+                <a class="x-tlink" href="https://wa.me/919419176883?text=Hello%20KGC%20India%2C%20I%27m%20interested%20in%20Kani%20Jamawar%20Shawls." target="_blank" rel="noopener">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="x-card">
+              <div class="x-card__media x-clip" style="--d:.2s"><img src="img/kgc-stoles.jpg" alt="Fine-wool stoles in soft solid colours with hand-rolled fringe" loading="lazy" /></div>
+              <div class="x-card__body">
+                <p class="x-card__idx x-label"><span>Stoles</span><span>03</span></p>
+                <h3>Fine-wool Stoles</h3>
+                <p>Soft solids with hand-rolled fringe, for every season.</p>
+                <a class="x-tlink" href="https://wa.me/919419176883?text=Hello%20KGC%20India%2C%20I%27m%20interested%20in%20Fine-wool%20Stoles." target="_blank" rel="noopener">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="x-card">
+              <div class="x-card__media x-clip" style="--d:.3s"><img src="img/kgc-scarf.jpg" alt="A silk-cashmere scarf printed with Kashmiri motifs" loading="lazy" /></div>
+              <div class="x-card__body">
+                <p class="x-card__idx x-label"><span>Scarves</span><span>04</span></p>
+                <h3>Silk-Cashmere Scarves</h3>
+                <p>Lightweight prints in Kashmiri motifs.</p>
+                <a class="x-tlink" href="https://wa.me/919419176883?text=Hello%20KGC%20India%2C%20I%27m%20interested%20in%20Silk-Cashmere%20Scarves." target="_blank" rel="noopener">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="x-card">
+              <div class="x-card__media x-clip" style="--d:.4s"><img src="img/kgc-dress.jpg" alt="An unstitched Kashmiri suit with aari and tilla embroidery" loading="lazy" /></div>
+              <div class="x-card__body">
+                <p class="x-card__idx x-label"><span>Dress materials</span><span>05</span></p>
+                <h3>Kashmiri Dress Materials</h3>
+                <p>Unstitched suits with aari and tilla embroidery.</p>
+                <a class="x-tlink" href="https://wa.me/919419176883?text=Hello%20KGC%20India%2C%20I%27m%20interested%20in%20Kashmiri%20Dress%20Materials." target="_blank" rel="noopener">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="x-progress" aria-hidden="true"><i id="x-progress"></i></div>
+        </section>
+
+        <!-- 05 Craft -->
+        <section class="x-craft x-rule" id="craft" aria-labelledby="craft-h">
+          <div class="x-craft__pin">
+            <div class="x-craft__media x-clip" id="x-craft-media" data-step="1">
+              <img src="img/kgc-artisan.jpg" alt="An artisan's hands working sozni embroidery with a fine needle" loading="lazy" />
+              <p class="x-craft__stepno" id="x-craft-no" aria-hidden="true">01</p>
+            </div>
+            <div class="x-craft__copy">
+              <p class="x-num x-rv">05 &nbsp;·&nbsp; The Craft</p>
+              <h2 class="x-h2 x-split" id="craft-h">Slow hands. <em>Lasting</em> pieces.</h2>
+              <ol class="x-steps" id="x-steps">
+                <li class="is-on"><b>01</b><h3>Fibre</h3><p>Fine wool and pashmina, chosen for softness and strength.</p></li>
+                <li><b>02</b><h3>Weave</h3><p>Hand-loomed and kani-woven by Kashmiri weavers.</p></li>
+                <li><b>03</b><h3>Embroider</h3><p>Sozni, aari and tilla, worked by hand, stitch by stitch.</p></li>
+                <li><b>04</b><h3>Inspect &amp; pack</h3><p>Every piece checked, folded and packed to export standard.</p></li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06 Wholesale -->
+        <section class="x-sec x-rule" id="wholesale" aria-labelledby="whole-h">
+          <div class="x-whole">
+            <div class="x-whole__lead">
+              <p class="x-num x-rv">06 &nbsp;·&nbsp; Wholesale &amp; Export</p>
+              <h2 class="x-h2 x-split" id="whole-h">For boutiques, brands and <em>importers.</em></h2>
+              <p class="x-body x-rv">Tell us what you need and we'll reply with designs, pricing and lead times.</p>
+              <p class="x-rv"><a class="x-btn x-mag" href="https://wa.me/919419176883?text=Hello%20KGC%20India%2C%20I%27d%20like%20a%20wholesale%20quote" target="_blank" rel="noopener"><span>Start a wholesale enquiry</span></a></p>
+            </div>
+            <ol class="x-whole__list">
+              <li class="x-rv"><b>01</b><span>Bulk and repeat orders</span></li>
+              <li class="x-rv" style="--d:.08s"><b>02</b><span>Private label and custom colours</span></li>
+              <li class="x-rv" style="--d:.16s"><b>03</b><span>Mixed-assortment cartons</span></li>
+              <li class="x-rv" style="--d:.24s"><b>04</b><span>Worldwide shipping support</span></li>
+              <li class="x-rv" style="--d:.32s"><b>05</b><span>Samples on request</span></li>
+            </ol>
+            <div class="x-marks" role="img" aria-label="Pashmina, Kani, Sozni">
+              <span class="x-rv" aria-hidden="true">Pashmina</span>
+              <span class="x-rv" style="--d:.12s" aria-hidden="true">Kani</span>
+              <span class="x-rv" style="--d:.24s" aria-hidden="true">Sozni</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07 Contact -->
+        <section class="x-sec x-sec--alt x-rule" id="contact" aria-labelledby="contact-h">
+          <div class="x-contact">
+            <div class="x-contact__info">
+              <p class="x-num x-rv">07 &nbsp;·&nbsp; Contact</p>
+              <h2 class="x-h2 x-split" id="contact-h">Let's make something <em>beautiful.</em></h2>
+              <dl class="x-dl x-rv">
+                <div><dt>Phone</dt><dd><a href="tel:+919419176883">+91 94191 76883</a></dd></div>
+                <div><dt>WhatsApp</dt><dd><a href="https://wa.me/919419176883" target="_blank" rel="noopener">+91 94191 76883</a></dd></div>
+                <div><dt>Location</dt><dd>Kashmir, India</dd></div>
+              </dl>
+            </div>
+            <form class="x-form x-rv" id="x-form" novalidate>
+              <div class="x-field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required /></div>
+              <div class="x-field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization" /></div>
+              <div class="x-field"><label for="f-country">Country</label><input id="f-country" name="country" autocomplete="country-name" /></div>
+              <div class="x-field">
+                <label for="f-product">Product interest</label>
+                <select id="f-product" name="product">
+                  <option>Pashmina Shawls</option>
+                  <option>Kani Shawls</option>
+                  <option>Stoles</option>
+                  <option>Scarves</option>
+                  <option>Dress Materials</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="x-field x-field--full"><label for="f-qty">Quantity</label><input id="f-qty" name="quantity" placeholder="e.g. pieces per design" /></div>
+              <div class="x-field x-field--full"><label for="f-msg">Message</label><textarea id="f-msg" name="message"></textarea></div>
+              <div class="x-form__foot">
+                <p>Sending opens WhatsApp with your details filled in.</p>
+                <button class="x-btn x-mag" type="submit"><span>Send on WhatsApp</span></button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="x-foot">
+        <img src="kgc-logo-transparent.png" alt="KGC India" loading="lazy" />
+        <div>
+          <p class="x-foot__line">KGC India · Luxury Kashmiri shawls, scarves, stoles &amp; dress materials</p>
+          <p><a class="x-tlink" href="tel:+919419176883">+91 94191 76883</a></p>
+        </div>
+        <a class="x-tlink" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        <div class="x-foot__base x-label"><span>© 2026 KGC India</span><span>Kashmir, India</span></div>
+      </footer>
+
+      <a class="x-wa" href="https://wa.me/919419176883" target="_blank" rel="noopener" aria-label="Chat with KGC India on WhatsApp"><svg aria-hidden="true"><use href="#x-wa-ico"/></svg></a>
+      <div class="x-view" id="x-view" aria-hidden="true">View</div>
+      <div class="x-dot" id="x-dot" aria-hidden="true"></div>
+    </div>
+    <script src="hark.js"></script>
+    <script>
+      (function () {
+        "use strict";
+        var doc = document, root = doc.documentElement, win = window;
+        root.setAttribute("data-theme", "light");
+        var reduce = win.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var fine = win.matchMedia("(hover: hover) and (pointer: fine)").matches;
+        var $ = function (s, c) { return (c || doc).querySelector(s); };
+        var $$ = function (s, c) { return [].slice.call((c || doc).querySelectorAll(s)); };
+
+        /* loader, then the hero */
+        function ready() { requestAnimationFrame(function () { root.classList.add("x-ready"); }); }
+        if (root.classList.contains("x-loading")) {
+          var loader = $(".x-loader");
+          setTimeout(function () {
+            loader.classList.add("is-up");
+            setTimeout(ready, 250);
+            setTimeout(function () { root.classList.remove("x-loading"); try { sessionStorage.setItem("kgc-loaded", "1"); } catch (e) {} }, 1050);
+          }, 2300);
+        } else ready();
+
+        /* nav */
+        var nav = $("#x-nav"), burger = $(".x-burger"), menu = $("#x-menu");
+        function setMenu(open) {
+          root.classList.toggle("x-menu-open", open);
+          burger.setAttribute("aria-expanded", open ? "true" : "false");
+          burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        }
+        burger.addEventListener("click", function () { setMenu(!root.classList.contains("x-menu-open")); });
+        $$("a", menu).forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+        doc.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+        var navLinks = $$(".x-nav__links a");
+        if ("IntersectionObserver" in win) {
+          var secIO = new IntersectionObserver(function (es) {
+            es.forEach(function (e) {
+              if (!e.isIntersecting) return;
+              navLinks.forEach(function (a) { a.classList.toggle("is-on", a.getAttribute("href") === "#" + e.target.id); });
+            });
+          }, { rootMargin: "-45% 0px -50% 0px" });
+          $$("main section[id]").forEach(function (s) { secIO.observe(s); });
+        }
+
+        /* split headings into words, staggered line by line */
+        function splitNode(node) {
+          [].slice.call(node.childNodes).forEach(function (n) {
+            if (n.nodeType === 3) {
+              var frag = doc.createDocumentFragment();
+              n.textContent.split(/(\s+)/).forEach(function (part) {
+                if (!part) return;
+                if (/^\s+$/.test(part)) { frag.appendChild(doc.createTextNode(" ")); return; }
+                var w = doc.createElement("span"); w.className = "x-w";
+                var i = doc.createElement("span"); i.textContent = part;
+                w.appendChild(i); frag.appendChild(w);
+              });
+              n.parentNode.replaceChild(frag, n);
+            } else if (n.nodeType === 1) splitNode(n);
+          });
+        }
+        var splits = $$(".x-split");
+        splits.forEach(splitNode);
+        function lineDelays() {
+          splits.forEach(function (h) {
+            var top = null, line = -1;
+            $$(".x-w", h).forEach(function (w) {
+              if (top === null || Math.abs(w.offsetTop - top) > 4) { line++; top = w.offsetTop; }
+              w.firstChild.style.setProperty("--d", (line * 0.12).toFixed(2) + "s");
+            });
+          });
+        }
+        lineDelays();
+        if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(lineDelays);
+
+        /* scroll reveals */
+        var revealEls = $$(".x-split, .x-rv, .x-clip");
+        if ("IntersectionObserver" in win && !reduce) {
+          var io = new IntersectionObserver(function (es) {
+            es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+          }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+          revealEls.forEach(function (el) { io.observe(el); });
+        } else revealEls.forEach(function (el) { el.classList.add("is-in"); });
+
+        /* collection: drag, arrows, progress, view label */
+        var track = $("#x-track"), bar = $("#x-progress"), view = $("#x-view");
+        function progress() {
+          var max = track.scrollWidth - track.clientWidth;
+          var vis = track.clientWidth / track.scrollWidth;
+          var p = max > 0 ? track.scrollLeft / max : 1;
+          bar.style.transform = "scaleX(" + (vis + (1 - vis) * p).toFixed(4) + ")";
+        }
+        track.addEventListener("scroll", progress, { passive: true });
+        win.addEventListener("resize", progress);
+        progress();
+        $$(".x-arrow").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var card = $(".x-card", track);
+            track.scrollBy({ left: +b.getAttribute("data-dir") * (card.offsetWidth + 24), behavior: reduce ? "auto" : "smooth" });
+          });
+        });
+        var drag = null;
+        track.addEventListener("pointerdown", function (e) {
+          if (e.pointerType !== "mouse" || e.button !== 0) return;
+          drag = { x: e.clientX, left: track.scrollLeft, moved: false };
+        });
+        win.addEventListener("pointermove", function (e) {
+          if (!drag) return;
+          var dx = e.clientX - drag.x;
+          if (!drag.moved && Math.abs(dx) > 5) { drag.moved = true; track.classList.add("is-drag"); }
+          if (drag.moved) { track.scrollLeft = drag.left - dx; e.preventDefault(); }
+        });
+        win.addEventListener("pointerup", function () {
+          if (!drag) return;
+          var moved = drag.moved; drag = null;
+          if (moved) {
+            track.classList.remove("is-drag");
+            var card = $(".x-card", track), step = card.offsetWidth + 24;
+            track.scrollTo({ left: Math.round(track.scrollLeft / step) * step, behavior: reduce ? "auto" : "smooth" });
+          }
+        });
+        track.addEventListener("dragstart", function (e) { e.preventDefault(); });
+
+        /* cursor: dot and View label */
+        var dot = $("#x-dot");
+        if (fine) {
+          root.classList.add("x-cursor");
+          win.addEventListener("pointermove", function (e) {
+            if (e.pointerType !== "mouse") return;
+            var x = e.clientX + "px", y = e.clientY + "px";
+            dot.style.setProperty("--dx", x); dot.style.setProperty("--dy", y);
+            view.style.setProperty("--cx", x); view.style.setProperty("--cy", y);
+            var t = e.target.closest ? e.target : null;
+            var overMedia = t && t.closest(".x-card__media");
+            view.classList.toggle("is-on", !!overMedia);
+            dot.classList.toggle("is-hidden", !!overMedia);
+            dot.classList.toggle("is-link", !overMedia && !!(t && t.closest("a, button, select, label")));
+          }, { passive: true });
+          doc.addEventListener("mouseleave", function () { dot.classList.add("is-hidden"); view.classList.remove("is-on"); });
+          doc.addEventListener("mouseenter", function () { dot.classList.remove("is-hidden"); });
+        }
+
+        /* magnetic buttons */
+        if (fine && !reduce) {
+          $$(".x-mag").forEach(function (b) {
+            var inner = b.firstElementChild;
+            b.addEventListener("pointermove", function (e) {
+              var r = b.getBoundingClientRect();
+              var dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+              b.style.transition = "transform .25s ease-out, background .4s, color .4s, border-color .4s";
+              b.style.transform = "translate(" + (dx * 0.22).toFixed(1) + "px," + (dy * 0.35).toFixed(1) + "px)";
+              if (inner) { inner.style.transition = "transform .25s ease-out"; inner.style.transform = "translate(" + (dx * 0.1).toFixed(1) + "px," + (dy * 0.12).toFixed(1) + "px)"; }
+            });
+            b.addEventListener("pointerleave", function () {
+              b.style.transition = "transform .7s cubic-bezier(.22,.8,.2,1), background .4s, color .4s, border-color .4s";
+              b.style.transform = "";
+              if (inner) { inner.style.transition = "transform .7s cubic-bezier(.22,.8,.2,1)"; inner.style.transform = ""; }
+            });
+          });
+        }
+
+        /* craft steps */
+        var craft = $("#craft"), steps = $$("#x-steps li"), stepList = $("#x-steps"), craftMedia = $("#x-craft-media"), craftNo = $("#x-craft-no");
+        var wide = win.matchMedia("(min-width: 961px)");
+        var current = -1;
+        function setStep(i) {
+          if (i === current) return;
+          current = i;
+          steps.forEach(function (li, k) { li.classList.toggle("is-on", k === i); });
+          craftMedia.setAttribute("data-step", i + 1);
+          craftNo.textContent = "0" + (i + 1);
+        }
+        function pinMode() { craft.classList.toggle("is-pinned", wide.matches); if (!wide.matches) { current = -1; steps.forEach(function (li) { li.classList.add("is-on"); }); } else setStep(0); }
+        if (wide.addEventListener) wide.addEventListener("change", pinMode);
+        pinMode();
+
+        /* scroll-driven loop: nav, parallax, marquee, craft */
+        var marquee = $("#x-marquee"), set = $(".x-marquee__set", marquee);
+        var heroMedia = $("#x-hero-media"), cardImgs = $$(".x-card__media img");
+        var lastY = win.scrollY, vel = 0, mx = 0, lastT = performance.now();
+        function frame(t) {
+          var dt = Math.min(64, t - lastT); lastT = t;
+          var y = win.scrollY, vh = win.innerHeight;
+          nav.classList.toggle("is-solid", y > 40);
+          var dy = y - lastY; lastY = y;
+          vel += (dy - vel) * 0.12;
+          if (!reduce) {
+            var w = set.offsetWidth;
+            mx -= (0.045 + Math.min(Math.abs(vel) * 0.02, 0.9)) * dt * (vel < -0.5 ? -1 : 1);
+            if (w) { if (mx <= -w) mx += w; if (mx > 0) mx -= w; }
+            marquee.style.transform = "translate3d(" + mx.toFixed(2) + "px,0,0)";
+            if (y < vh * 1.2 && win.innerWidth > 760) heroMedia.style.transform = "translate3d(0," + (y * 0.28).toFixed(1) + "px,0)";
+            cardImgs.forEach(function (img) {
+              var r = img.parentNode.getBoundingClientRect();
+              if (r.bottom < 0 || r.top > vh) return;
+              img.style.setProperty("--py", ((r.top + r.height / 2 - vh / 2) * -0.06).toFixed(1) + "px");
+            });
+          }
+          if (wide.matches) {
+            var r = craft.getBoundingClientRect();
+            var p = Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - vh)));
+            stepList.style.setProperty("--p", p.toFixed(4));
+            setStep(Math.min(steps.length - 1, Math.floor(p * steps.length * 0.999)));
+          }
+          requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+
+        /* enquiry form to WhatsApp */
+        var form = $("#x-form");
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var el = form.elements, nameEl = el.namedItem("name");
+          var name = nameEl.value.trim();
+          if (!name) { nameEl.setAttribute("aria-invalid", "true"); nameEl.focus(); return; }
+          nameEl.removeAttribute("aria-invalid");
+          var lines = ["Hello KGC India, I'd like to make an enquiry.", "", "Name: " + name];
+          [["Company", el.namedItem("company").value], ["Country", el.namedItem("country").value], ["Product interest", el.namedItem("product").value], ["Quantity", el.namedItem("quantity").value], ["Message", el.namedItem("message").value]].forEach(function (f) {
+            if (f[1].trim()) lines.push(f[0] + ": " + f[1].trim());
+          });
+          var url = "https://wa.me/919419176883?text=" + encodeURIComponent(lines.join("\n"));
+          var w = win.open(url, "_blank");
+          if (w) { try { w.opener = null; } catch (err) {} } else win.location.href = url;
+        });
+      })();
+    </script>
+  </body>
+</html>
